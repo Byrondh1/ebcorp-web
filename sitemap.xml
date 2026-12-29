@@ -68,7 +68,7 @@
   <!-- Blog -->
   <url>
     <loc>https://ebcorp.dev/pages/blog/</loc>
-    <lastmod>2026-09-24</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -203,6 +203,14 @@
     <priority>0.8</priority>
   </url>
 
+
+  <!-- Blog: artículo publicado el 2026-12-29 -->
+  <url>
+    <loc>https://ebcorp.dev/pages/blog/electricista-carchi-instalaciones-electricas.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
 
   <!-- Blog: artículos publicados el 2026-11-15 -->
   <url>
